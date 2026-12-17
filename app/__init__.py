@@ -1,0 +1,1 @@
+"""CartIQ Streamlit frontend package."""

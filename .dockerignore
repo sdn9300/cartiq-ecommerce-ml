@@ -1,0 +1,26 @@
+# Never copy restricted Coveo dataset files, heavy binaries, local caches, or logs into build context
+/data/
+/models/
+/mlruns/
+/mlartifacts/
+/logs/
+/artifacts/
+/backups/
+*.zip
+*.parquet
+*.csv
+*.feather
+*.joblib
+
+# Local environments, VCS, audit logs, tests & caches
+.venv/
+venv/
+env/
+.git/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+SESSION_AUDIT_LOG.md
+**/SESSION_AUDIT_LOG.md
+.env
+.env.*

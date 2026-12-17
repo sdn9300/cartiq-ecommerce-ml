@@ -1,0 +1,291 @@
+{
+  "generated_at_utc": "2026-12-06T06:51:08.185165+00:00",
+  "evaluation_split": "val",
+  "test_split_touched": false,
+  "unified_vocab_size": 66386,
+  "skus_with_desc_vec": 31950,
+  "skus_with_img_vec": 28370,
+  "search_projection_train_pairs": 271948,
+  "content_matrix_build_seconds": 28.11,
+  "val_examples": 395662,
+  "val_cold_start_with_search_examples": 7678,
+  "tuning_subset_size": 60000,
+  "tuning_grid": [
+    {
+      "alpha": 0.92,
+      "beta": 0.05,
+      "gamma": 0.03,
+      "mrr_at_20": 0.165966,
+      "f1_at_20": 0.05043
+    },
+    {
+      "alpha": 0.85,
+      "beta": 0.1,
+      "gamma": 0.05,
+      "mrr_at_20": 0.165233,
+      "f1_at_20": 0.049665
+    },
+    {
+      "alpha": 0.8,
+      "beta": 0.1,
+      "gamma": 0.1,
+      "mrr_at_20": 0.165029,
+      "f1_at_20": 0.049486
+    },
+    {
+      "alpha": 0.75,
+      "beta": 0.15,
+      "gamma": 0.1,
+      "mrr_at_20": 0.163936,
+      "f1_at_20": 0.04848
+    }
+  ],
+  "selected_weights": {
+    "alpha": 0.92,
+    "beta": 0.05,
+    "gamma": 0.03
+  },
+  "artifact_path": "C:/My Projects/Data Science & Data Analytics Projects/Portfolio Project/Cart IQ ML E-Commerce Project/models/recommender/hybrid_recommender.joblib",
+  "models": [
+    {
+      "model_name": "content_description_only",
+      "weights": {
+        "alpha": 0.0,
+        "beta": 1.0,
+        "gamma": 0.0,
+        "image_weight": 0.0
+      },
+      "inference_seconds": 7.49,
+      "metrics": {
+        "n_examples": 395662,
+        "mrr_at_20": 0.080719,
+        "f1_at_20": 0.024634,
+        "recall_at_5": 0.096881,
+        "recall_at_10": 0.12119,
+        "recall_at_20": 0.151498,
+        "precision_at_5": 0.034734,
+        "precision_at_10": 0.022114,
+        "ndcg_at_20": 0.098287,
+        "map_at_20": 0.070398,
+        "coverage_at_20": 0.460353,
+        "popularity_bias_at_20": {
+          "mean_train_relative_freq": 0.001239,
+          "top10_rec_concentration": 0.198349,
+          "unique_items_recommended": 30561
+        }
+      },
+      "warm_mrr_at_20": 0.128213,
+      "cold_start_with_search_mrr_at_20": 0.002613
+    },
+    {
+      "model_name": "content_image_only",
+      "weights": {
+        "alpha": 0.0,
+        "beta": 1.0,
+        "gamma": 0.0,
+        "image_weight": 1.0
+      },
+      "inference_seconds": 10.25,
+      "metrics": {
+        "n_examples": 395662,
+        "mrr_at_20": 0.033965,
+        "f1_at_20": 0.013812,
+        "recall_at_5": 0.042807,
+        "recall_at_10": 0.060733,
+        "recall_at_20": 0.089457,
+        "precision_at_5": 0.014498,
+        "precision_at_10": 0.010472,
+        "ndcg_at_20": 0.048315,
+        "map_at_20": 0.030232,
+        "coverage_at_20": 0.415901,
+        "popularity_bias_at_20": {
+          "mean_train_relative_freq": 0.001295,
+          "top10_rec_concentration": 0.210256,
+          "unique_items_recommended": 27610
+        }
+      },
+      "warm_mrr_at_20": 0.051689,
+      "cold_start_with_search_mrr_at_20": 0.002613
+    },
+    {
+      "model_name": "content_multimodal",
+      "weights": {
+        "alpha": 0.0,
+        "beta": 1.0,
+        "gamma": 0.0,
+        "image_weight": 0.35
+      },
+      "inference_seconds": 11.74,
+      "metrics": {
+        "n_examples": 395662,
+        "mrr_at_20": 0.073432,
+        "f1_at_20": 0.027436,
+        "recall_at_5": 0.089891,
+        "recall_at_10": 0.124953,
+        "recall_at_20": 0.168059,
+        "precision_at_5": 0.031811,
+        "precision_at_10": 0.022639,
+        "ndcg_at_20": 0.097846,
+        "map_at_20": 0.064972,
+        "coverage_at_20": 0.463321,
+        "popularity_bias_at_20": {
+          "mean_train_relative_freq": 0.001243,
+          "top10_rec_concentration": 0.19923,
+          "unique_items_recommended": 30758
+        }
+      },
+      "warm_mrr_at_20": 0.116286,
+      "cold_start_with_search_mrr_at_20": 0.002613
+    },
+    {
+      "model_name": "search_projected_only",
+      "weights": {
+        "alpha": 0.0,
+        "beta": 0.0,
+        "gamma": 1.0,
+        "image_weight": 0.35
+      },
+      "inference_seconds": 11.42,
+      "metrics": {
+        "n_examples": 395662,
+        "mrr_at_20": 0.0106,
+        "f1_at_20": 0.005979,
+        "recall_at_5": 0.016141,
+        "recall_at_10": 0.025769,
+        "recall_at_20": 0.043546,
+        "precision_at_5": 0.004793,
+        "precision_at_10": 0.003941,
+        "ndcg_at_20": 0.019187,
+        "map_at_20": 0.01048,
+        "coverage_at_20": 0.221839,
+        "popularity_bias_at_20": {
+          "mean_train_relative_freq": 0.002714,
+          "top10_rec_concentration": 0.460777,
+          "unique_items_recommended": 14727
+        }
+      },
+      "warm_mrr_at_20": 0.012709,
+      "cold_start_with_search_mrr_at_20": 0.025823
+    },
+    {
+      "model_name": "cf_behaviour_only",
+      "weights": {
+        "alpha": 1.0,
+        "beta": 0.0,
+        "gamma": 0.0,
+        "image_weight": 0.35
+      },
+      "inference_seconds": 9.32,
+      "metrics": {
+        "n_examples": 395662,
+        "mrr_at_20": 0.164883,
+        "f1_at_20": 0.050001,
+        "recall_at_5": 0.212522,
+        "recall_at_10": 0.257834,
+        "recall_at_20": 0.299864,
+        "precision_at_5": 0.078297,
+        "precision_at_10": 0.048349,
+        "ndcg_at_20": 0.202123,
+        "map_at_20": 0.154561,
+        "coverage_at_20": 0.714624,
+        "popularity_bias_at_20": {
+          "mean_train_relative_freq": 0.001366,
+          "top10_rec_concentration": 0.208966,
+          "unique_items_recommended": 47441
+        }
+      },
+      "warm_mrr_at_20": 0.265967,
+      "cold_start_with_search_mrr_at_20": 0.002613
+    },
+    {
+      "model_name": "hybrid_no_image",
+      "weights": {
+        "alpha": 0.92,
+        "beta": 0.05,
+        "gamma": 0.03,
+        "image_weight": 0.0
+      },
+      "inference_seconds": 28.24,
+      "metrics": {
+        "n_examples": 395662,
+        "mrr_at_20": 0.165194,
+        "f1_at_20": 0.05011,
+        "recall_at_5": 0.212947,
+        "recall_at_10": 0.259144,
+        "recall_at_20": 0.301298,
+        "precision_at_5": 0.078321,
+        "precision_at_10": 0.048485,
+        "ndcg_at_20": 0.202613,
+        "map_at_20": 0.154791,
+        "coverage_at_20": 0.710797,
+        "popularity_bias_at_20": {
+          "mean_train_relative_freq": 0.001303,
+          "top10_rec_concentration": 0.197502,
+          "unique_items_recommended": 47187
+        }
+      },
+      "warm_mrr_at_20": 0.26574,
+      "cold_start_with_search_mrr_at_20": 0.025821
+    },
+    {
+      "model_name": "hybrid_no_search",
+      "weights": {
+        "alpha": 0.9410000000000001,
+        "beta": 0.059000000000000004,
+        "gamma": 0.0,
+        "image_weight": 0.35
+      },
+      "inference_seconds": 21.09,
+      "metrics": {
+        "n_examples": 395662,
+        "mrr_at_20": 0.164795,
+        "f1_at_20": 0.050058,
+        "recall_at_5": 0.212393,
+        "recall_at_10": 0.258205,
+        "recall_at_20": 0.300192,
+        "precision_at_5": 0.078237,
+        "precision_at_10": 0.048403,
+        "ndcg_at_20": 0.202126,
+        "map_at_20": 0.154455,
+        "coverage_at_20": 0.704983,
+        "popularity_bias_at_20": {
+          "mean_train_relative_freq": 0.001358,
+          "top10_rec_concentration": 0.207327,
+          "unique_items_recommended": 46801
+        }
+      },
+      "warm_mrr_at_20": 0.265823,
+      "cold_start_with_search_mrr_at_20": 0.002613
+    },
+    {
+      "model_name": "hybrid_full_tuned",
+      "weights": {
+        "alpha": 0.92,
+        "beta": 0.05,
+        "gamma": 0.03,
+        "image_weight": 0.35
+      },
+      "inference_seconds": 36.92,
+      "metrics": {
+        "n_examples": 395662,
+        "mrr_at_20": 0.165296,
+        "f1_at_20": 0.050319,
+        "recall_at_5": 0.213251,
+        "recall_at_10": 0.259607,
+        "recall_at_20": 0.302556,
+        "precision_at_5": 0.078422,
+        "precision_at_10": 0.048559,
+        "ndcg_at_20": 0.203064,
+        "map_at_20": 0.154998,
+        "coverage_at_20": 0.715332,
+        "popularity_bias_at_20": {
+          "mean_train_relative_freq": 0.001306,
+          "top10_rec_concentration": 0.197909,
+          "unique_items_recommended": 47488
+        }
+      },
+      "warm_mrr_at_20": 0.265905,
+      "cold_start_with_search_mrr_at_20": 0.025821
+    }
+  ]
+}

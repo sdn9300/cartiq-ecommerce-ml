@@ -1,0 +1,43 @@
+# Local session audit logs & review/planning notes (strictly local only)
+SESSION_AUDIT_LOG.md
+**/SESSION_AUDIT_LOG.md
+/docs/
+
+# Restricted Coveo SIGIR eCom dataset & derived data layers (never commit raw/processed data)
+/data/*
+!/data/README.md
+*.csv
+*.parquet
+*.feather
+
+# Environments & secrets
+.venv/
+venv/
+env/
+.env
+.env.*
+*.pem
+*.key
+
+# Python caches & testing
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# MLflow, model artifacts, backups & inference logs
+/mlruns/
+/mlartifacts/
+/models/
+/artifacts/
+/logs/
+/backups/
+/downloads/
+*.zip
+
+# Jupyter & OS
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

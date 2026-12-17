@@ -1,0 +1,85 @@
+{
+  "generated_at_utc": "2026-12-06T04:00:23.825432+00:00",
+  "seed": 42,
+  "split_ratios": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "gold_parquet": "data/gold/full/fact_cart_prediction.parquet",
+  "total_cart_sessions_seen": 214684,
+  "eligible_sessions_with_snapshots": 214585,
+  "sessions_with_zero_valid_snapshots": 0,
+  "multi_add_sessions": 62873,
+  "exclusions": {
+    "purchase_before_first_add": 99
+  },
+  "total_checkpoint_snapshots": 871293,
+  "session_split_leakage_count": 0,
+  "splits": {
+    "train": {
+      "sessions": 150086,
+      "snapshots": 610218
+    },
+    "val": {
+      "sessions": 32252,
+      "snapshots": 130544
+    },
+    "test": {
+      "sessions": 32247,
+      "snapshots": 130531
+    }
+  },
+  "label_distribution": {
+    "session_level": {
+      "sku_purchase_positive_sessions": 43964,
+      "sku_purchase_positive_rate_pct": 20.49,
+      "session_purchase_positive_sessions": 46039,
+      "session_purchase_positive_rate_pct": 21.45
+    },
+    "by_checkpoint": {
+      "0": {
+        "rows": 214585,
+        "sku_positive_count": 43964,
+        "sku_positive_rate_pct": 20.49,
+        "session_positive_count": 46039,
+        "session_positive_rate_pct": 21.45
+      },
+      "2": {
+        "rows": 179336,
+        "sku_positive_count": 40888,
+        "sku_positive_rate_pct": 22.8,
+        "session_positive_count": 42963,
+        "session_positive_rate_pct": 23.96
+      },
+      "4": {
+        "rows": 146317,
+        "sku_positive_count": 31721,
+        "sku_positive_rate_pct": 21.68,
+        "session_positive_count": 33796,
+        "session_positive_rate_pct": 23.1
+      },
+      "6": {
+        "rows": 125568,
+        "sku_positive_count": 27854,
+        "sku_positive_rate_pct": 22.18,
+        "session_positive_count": 29925,
+        "session_positive_rate_pct": 23.83
+      },
+      "8": {
+        "rows": 109510,
+        "sku_positive_count": 24506,
+        "sku_positive_rate_pct": 22.38,
+        "session_positive_count": 26567,
+        "session_positive_rate_pct": 24.26
+      },
+      "10": {
+        "rows": 95977,
+        "sku_positive_count": 21406,
+        "sku_positive_rate_pct": 22.3,
+        "session_positive_count": 23431,
+        "session_positive_rate_pct": 24.41
+      }
+    }
+  }
+}

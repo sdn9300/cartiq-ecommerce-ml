@@ -1,0 +1,1 @@
+"""CartIQ FastAPI backend package."""

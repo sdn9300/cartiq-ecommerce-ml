@@ -1,0 +1,24 @@
+# Core Scientific & Data Stack (verified compatible with Python 3.14)
+numpy>=2.0
+pandas>=2.2
+polars>=2.0
+duckdb>=2.0
+pyarrow>=18.0
+scipy>=1.14
+scikit-learn>=1.6
+lightgbm>=4.5
+shap>=0.47
+fastapi>=0.115
+uvicorn>=0.32
+pydantic>=2.10
+pyyaml>=6.0
+plotly>=5.24
+streamlit>=1.40
+mlflow-skinny>=3.0
+pytest>=8.0
+
+# Phase 11 Conversational Analytics Agent
+langgraph>=1.0
+langchain-core>=1.0
+groq>=1.0
+openai>=2.0

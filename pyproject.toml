@@ -1,0 +1,10 @@
+[project]
+name = "cartiq"
+version = "0.1.0"
+description = "CartIQ - E-Commerce Conversion Intelligence and Session-Based Personalization Engine"
+readme = "README.md"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

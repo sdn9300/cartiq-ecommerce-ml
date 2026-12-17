@@ -1,0 +1,34 @@
+services:
+  api:
+    build: .
+    container_name: cartiq-api
+    command: uvicorn api.main:app --host 0.0.0.0 --port 8000
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./models:/app/models:ro
+      - ./reports:/app/reports:ro
+      - ./logs:/app/logs
+      - ./data:/app/data:ro
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+
+  frontend:
+    build: .
+    container_name: cartiq-streamlit
+    command: streamlit run app/Home.py --server.address=0.0.0.0 --server.port=8501
+    ports:
+      - "8501:8501"
+    environment:
+      - CARTIQ_API_URL=http://api:8000
+    volumes:
+      - ./reports:/app/reports:ro
+      - ./mlruns:/app/mlruns:ro
+      - ./data:/app/data:ro
+    depends_on:
+      api:
+        condition: service_healthy

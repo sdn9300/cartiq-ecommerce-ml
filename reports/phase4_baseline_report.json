@@ -1,0 +1,1223 @@
+{
+  "generated_at_utc": "2026-12-06T04:26:22.316703+00:00",
+  "gold_parquet": "C:/My Projects/Data Science & Data Analytics Projects/Portfolio Project/Cart IQ ML E-Commerce Project/data/gold/full/fact_cart_prediction.parquet",
+  "evaluation_split": "val",
+  "test_split_touched": false,
+  "train_rows": 610218,
+  "val_rows": 130544,
+  "train_positive_rate": 0.21974,
+  "val_positive_rate": 0.217084,
+  "feature_count_raw": 37,
+  "models": [
+    {
+      "model_name": "dummy_most_frequent",
+      "train_seconds": 7.276,
+      "val_inference_seconds": 0.289,
+      "artifact_path": "C:/My Projects/Data Science & Data Analytics Projects/Portfolio Project/Cart IQ ML E-Commerce Project/models/baselines/dummy_most_frequent.joblib",
+      "validation_metrics": {
+        "n_samples": 130544,
+        "positive_rate": 0.217084,
+        "roc_auc": 0.5,
+        "pr_auc": 0.217084,
+        "log_loss": 3.498979,
+        "brier_score": 0.217084,
+        "capacity_precision": {
+          "top_5pct": 0.220469,
+          "top_10pct": 0.230964,
+          "top_20pct": 0.216515
+        },
+        "at_0_50": {
+          "threshold": 0.5,
+          "accuracy": 0.782916,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "coveo_weighted_micro_f1": 3.521714,
+          "checkpoint_accuracy": {
+            "0": 0.795827,
+            "2": 0.772981,
+            "4": 0.785217,
+            "6": 0.779847,
+            "8": 0.778381,
+            "10": 0.778219
+          },
+          "confusion_matrix": {
+            "tn": 102205,
+            "fp": 0,
+            "fn": 28339,
+            "tp": 0
+          }
+        },
+        "best_by_coveo_weighted_micro_f1": {
+          "threshold": 0.3,
+          "accuracy": 0.782916,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "coveo_weighted_micro_f1": 3.521714,
+          "checkpoint_accuracy": {
+            "0": 0.795827,
+            "2": 0.772981,
+            "4": 0.785217,
+            "6": 0.779847,
+            "8": 0.778381,
+            "10": 0.778219
+          },
+          "confusion_matrix": {
+            "tn": 102205,
+            "fp": 0,
+            "fn": 28339,
+            "tp": 0
+          }
+        },
+        "best_by_f1": {
+          "threshold": 0.3,
+          "accuracy": 0.782916,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "coveo_weighted_micro_f1": 3.521714,
+          "checkpoint_accuracy": {
+            "0": 0.795827,
+            "2": 0.772981,
+            "4": 0.785217,
+            "6": 0.779847,
+            "8": 0.778381,
+            "10": 0.778219
+          },
+          "confusion_matrix": {
+            "tn": 102205,
+            "fp": 0,
+            "fn": 28339,
+            "tp": 0
+          }
+        },
+        "threshold_sweep": [
+          {
+            "threshold": 0.3,
+            "accuracy": 0.782916,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "coveo_weighted_micro_f1": 3.521714,
+            "checkpoint_accuracy": {
+              "0": 0.795827,
+              "2": 0.772981,
+              "4": 0.785217,
+              "6": 0.779847,
+              "8": 0.778381,
+              "10": 0.778219
+            },
+            "confusion_matrix": {
+              "tn": 102205,
+              "fp": 0,
+              "fn": 28339,
+              "tp": 0
+            }
+          },
+          {
+            "threshold": 0.4,
+            "accuracy": 0.782916,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "coveo_weighted_micro_f1": 3.521714,
+            "checkpoint_accuracy": {
+              "0": 0.795827,
+              "2": 0.772981,
+              "4": 0.785217,
+              "6": 0.779847,
+              "8": 0.778381,
+              "10": 0.778219
+            },
+            "confusion_matrix": {
+              "tn": 102205,
+              "fp": 0,
+              "fn": 28339,
+              "tp": 0
+            }
+          },
+          {
+            "threshold": 0.5,
+            "accuracy": 0.782916,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "coveo_weighted_micro_f1": 3.521714,
+            "checkpoint_accuracy": {
+              "0": 0.795827,
+              "2": 0.772981,
+              "4": 0.785217,
+              "6": 0.779847,
+              "8": 0.778381,
+              "10": 0.778219
+            },
+            "confusion_matrix": {
+              "tn": 102205,
+              "fp": 0,
+              "fn": 28339,
+              "tp": 0
+            }
+          },
+          {
+            "threshold": 0.6,
+            "accuracy": 0.782916,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "coveo_weighted_micro_f1": 3.521714,
+            "checkpoint_accuracy": {
+              "0": 0.795827,
+              "2": 0.772981,
+              "4": 0.785217,
+              "6": 0.779847,
+              "8": 0.778381,
+              "10": 0.778219
+            },
+            "confusion_matrix": {
+              "tn": 102205,
+              "fp": 0,
+              "fn": 28339,
+              "tp": 0
+            }
+          },
+          {
+            "threshold": 0.7,
+            "accuracy": 0.782916,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "coveo_weighted_micro_f1": 3.521714,
+            "checkpoint_accuracy": {
+              "0": 0.795827,
+              "2": 0.772981,
+              "4": 0.785217,
+              "6": 0.779847,
+              "8": 0.778381,
+              "10": 0.778219
+            },
+            "confusion_matrix": {
+              "tn": 102205,
+              "fp": 0,
+              "fn": 28339,
+              "tp": 0
+            }
+          }
+        ]
+      },
+      "top_features": []
+    },
+    {
+      "model_name": "logistic_regression",
+      "train_seconds": 21.455,
+      "val_inference_seconds": 0.416,
+      "artifact_path": "C:/My Projects/Data Science & Data Analytics Projects/Portfolio Project/Cart IQ ML E-Commerce Project/models/baselines/logistic_regression.joblib",
+      "validation_metrics": {
+        "n_samples": 130544,
+        "positive_rate": 0.217084,
+        "roc_auc": 0.655298,
+        "pr_auc": 0.324721,
+        "log_loss": 0.499689,
+        "brier_score": 0.16209,
+        "capacity_precision": {
+          "top_5pct": 0.404167,
+          "top_10pct": 0.389383,
+          "top_20pct": 0.359799
+        },
+        "at_0_50": {
+          "threshold": 0.5,
+          "accuracy": 0.78025,
+          "precision": 0.370536,
+          "recall": 0.017573,
+          "f1": 0.033555,
+          "coveo_weighted_micro_f1": 3.509513,
+          "checkpoint_accuracy": {
+            "0": 0.794183,
+            "2": 0.770675,
+            "4": 0.782105,
+            "6": 0.776601,
+            "8": 0.774965,
+            "10": 0.774876
+          },
+          "confusion_matrix": {
+            "tn": 101359,
+            "fp": 846,
+            "fn": 27841,
+            "tp": 498
+          }
+        },
+        "best_by_coveo_weighted_micro_f1": {
+          "threshold": 0.7,
+          "accuracy": 0.782426,
+          "precision": 0.228814,
+          "recall": 0.000953,
+          "f1": 0.001898,
+          "coveo_weighted_micro_f1": 3.519462,
+          "checkpoint_accuracy": {
+            "0": 0.795517,
+            "2": 0.772721,
+            "4": 0.784805,
+            "6": 0.779155,
+            "8": 0.777588,
+            "10": 0.777383
+          },
+          "confusion_matrix": {
+            "tn": 102114,
+            "fp": 91,
+            "fn": 28312,
+            "tp": 27
+          }
+        },
+        "best_by_f1": {
+          "threshold": 0.3,
+          "accuracy": 0.733584,
+          "precision": 0.366224,
+          "recall": 0.311055,
+          "f1": 0.336393,
+          "coveo_weighted_micro_f1": 3.298266,
+          "checkpoint_accuracy": {
+            "0": 0.752853,
+            "2": 0.724082,
+            "4": 0.724897,
+            "6": 0.72574,
+            "8": 0.728787,
+            "10": 0.737066
+          },
+          "confusion_matrix": {
+            "tn": 86950,
+            "fp": 15255,
+            "fn": 19524,
+            "tp": 8815
+          }
+        },
+        "threshold_sweep": [
+          {
+            "threshold": 0.3,
+            "accuracy": 0.733584,
+            "precision": 0.366224,
+            "recall": 0.311055,
+            "f1": 0.336393,
+            "coveo_weighted_micro_f1": 3.298266,
+            "checkpoint_accuracy": {
+              "0": 0.752853,
+              "2": 0.724082,
+              "4": 0.724897,
+              "6": 0.72574,
+              "8": 0.728787,
+              "10": 0.737066
+            },
+            "confusion_matrix": {
+              "tn": 86950,
+              "fp": 15255,
+              "fn": 19524,
+              "tp": 8815
+            }
+          },
+          {
+            "threshold": 0.4,
+            "accuracy": 0.774781,
+            "precision": 0.401484,
+            "recall": 0.076361,
+            "f1": 0.128317,
+            "coveo_weighted_micro_f1": 3.484463,
+            "checkpoint_accuracy": {
+              "0": 0.79037,
+              "2": 0.767291,
+              "4": 0.774966,
+              "6": 0.769845,
+              "8": 0.768316,
+              "10": 0.767356
+            },
+            "confusion_matrix": {
+              "tn": 98979,
+              "fp": 3226,
+              "fn": 26175,
+              "tp": 2164
+            }
+          },
+          {
+            "threshold": 0.5,
+            "accuracy": 0.78025,
+            "precision": 0.370536,
+            "recall": 0.017573,
+            "f1": 0.033555,
+            "coveo_weighted_micro_f1": 3.509513,
+            "checkpoint_accuracy": {
+              "0": 0.794183,
+              "2": 0.770675,
+              "4": 0.782105,
+              "6": 0.776601,
+              "8": 0.774965,
+              "10": 0.774876
+            },
+            "confusion_matrix": {
+              "tn": 101359,
+              "fp": 846,
+              "fn": 27841,
+              "tp": 498
+            }
+          },
+          {
+            "threshold": 0.6,
+            "accuracy": 0.781951,
+            "precision": 0.328804,
+            "recall": 0.00427,
+            "f1": 0.00843,
+            "coveo_weighted_micro_f1": 3.517308,
+            "checkpoint_accuracy": {
+              "0": 0.795113,
+              "2": 0.7722,
+              "4": 0.784119,
+              "6": 0.77841,
+              "8": 0.777466,
+              "10": 0.777105
+            },
+            "confusion_matrix": {
+              "tn": 101958,
+              "fp": 247,
+              "fn": 28218,
+              "tp": 121
+            }
+          },
+          {
+            "threshold": 0.7,
+            "accuracy": 0.782426,
+            "precision": 0.228814,
+            "recall": 0.000953,
+            "f1": 0.001898,
+            "coveo_weighted_micro_f1": 3.519462,
+            "checkpoint_accuracy": {
+              "0": 0.795517,
+              "2": 0.772721,
+              "4": 0.784805,
+              "6": 0.779155,
+              "8": 0.777588,
+              "10": 0.777383
+            },
+            "confusion_matrix": {
+              "tn": 102114,
+              "fp": 91,
+              "fn": 28312,
+              "tp": 27
+            }
+          }
+        ]
+      },
+      "top_features": [
+        {
+          "feature": "non_paired_event_count",
+          "importance": 1.363386,
+          "signed_coef": -1.363386
+        },
+        {
+          "feature": "pageview_count",
+          "importance": 1.00359,
+          "signed_coef": 1.00359
+        },
+        {
+          "feature": "event_count",
+          "importance": 0.688655,
+          "signed_coef": 0.688655
+        },
+        {
+          "feature": "target_product_category_l1_0665a81d19c89281cc00e7f7d779ded2ed42c933838602c303f2364d8e6b7059",
+          "importance": 0.488163,
+          "signed_coef": -0.488163
+        },
+        {
+          "feature": "unique_products_viewed",
+          "importance": 0.415069,
+          "signed_coef": -0.415069
+        },
+        {
+          "feature": "target_views_per_session_event",
+          "importance": 0.386244,
+          "signed_coef": -0.386244
+        },
+        {
+          "feature": "target_product_interest_ratio",
+          "importance": 0.304406,
+          "signed_coef": 0.304406
+        },
+        {
+          "feature": "target_product_category_l1_f799512e75c65fd48a6f5623fa0546ce00e4d0e491079973f10d578a8d98c150",
+          "importance": 0.23797,
+          "signed_coef": -0.23797
+        },
+        {
+          "feature": "remove_count",
+          "importance": 0.198697,
+          "signed_coef": 0.198697
+        },
+        {
+          "feature": "target_product_category_l1_115a6a7017ee55752b8487c77dfde92b0d501d10a2e69c420d5d535205b27f81",
+          "importance": 0.197107,
+          "signed_coef": -0.197107
+        },
+        {
+          "feature": "target_product_category_l1_f549918f716c59de0018c6252a3d95db8ddf857c02399cc29d72613cf565d0dc",
+          "importance": 0.196482,
+          "signed_coef": -0.196482
+        },
+        {
+          "feature": "target_product_category_l1_06fa312761d4b39e2f649781514ac69a4c1505c221fc463426d38a2de1679683",
+          "importance": 0.122793,
+          "signed_coef": -0.122793
+        }
+      ]
+    },
+    {
+      "model_name": "logistic_regression_balanced",
+      "train_seconds": 20.48,
+      "val_inference_seconds": 0.389,
+      "artifact_path": "C:/My Projects/Data Science & Data Analytics Projects/Portfolio Project/Cart IQ ML E-Commerce Project/models/baselines/logistic_regression_balanced.joblib",
+      "validation_metrics": {
+        "n_samples": 130544,
+        "positive_rate": 0.217084,
+        "roc_auc": 0.65659,
+        "pr_auc": 0.325439,
+        "log_loss": 0.65718,
+        "brier_score": 0.23164,
+        "capacity_precision": {
+          "top_5pct": 0.40478,
+          "top_10pct": 0.392523,
+          "top_20pct": 0.361868
+        },
+        "at_0_50": {
+          "threshold": 0.5,
+          "accuracy": 0.623246,
+          "precision": 0.310949,
+          "recall": 0.604891,
+          "f1": 0.410749,
+          "coveo_weighted_micro_f1": 2.801048,
+          "checkpoint_accuracy": {
+            "0": 0.650781,
+            "2": 0.597018,
+            "4": 0.597529,
+            "6": 0.61561,
+            "8": 0.631184,
+            "10": 0.650581
+          },
+          "confusion_matrix": {
+            "tn": 64219,
+            "fp": 37986,
+            "fn": 11197,
+            "tp": 17142
+          }
+        },
+        "best_by_coveo_weighted_micro_f1": {
+          "threshold": 0.7,
+          "accuracy": 0.773264,
+          "precision": 0.404459,
+          "recall": 0.094111,
+          "f1": 0.152692,
+          "coveo_weighted_micro_f1": 3.477581,
+          "checkpoint_accuracy": {
+            "0": 0.789191,
+            "2": 0.76573,
+            "4": 0.772677,
+            "6": 0.768621,
+            "8": 0.766791,
+            "10": 0.765963
+          },
+          "confusion_matrix": {
+            "tn": 98278,
+            "fp": 3927,
+            "fn": 25672,
+            "tp": 2667
+          }
+        },
+        "best_by_f1": {
+          "threshold": 0.5,
+          "accuracy": 0.623246,
+          "precision": 0.310949,
+          "recall": 0.604891,
+          "f1": 0.410749,
+          "coveo_weighted_micro_f1": 2.801048,
+          "checkpoint_accuracy": {
+            "0": 0.650781,
+            "2": 0.597018,
+            "4": 0.597529,
+            "6": 0.61561,
+            "8": 0.631184,
+            "10": 0.650581
+          },
+          "confusion_matrix": {
+            "tn": 64219,
+            "fp": 37986,
+            "fn": 11197,
+            "tp": 17142
+          }
+        },
+        "threshold_sweep": [
+          {
+            "threshold": 0.3,
+            "accuracy": 0.281821,
+            "precision": 0.228255,
+            "recall": 0.969441,
+            "f1": 0.369509,
+            "coveo_weighted_micro_f1": 1.272715,
+            "checkpoint_accuracy": {
+              "0": 0.253411,
+              "2": 0.273427,
+              "4": 0.26746,
+              "6": 0.290966,
+              "8": 0.311657,
+              "10": 0.337163
+            },
+            "confusion_matrix": {
+              "tn": 9317,
+              "fp": 92888,
+              "fn": 866,
+              "tp": 27473
+            }
+          },
+          {
+            "threshold": 0.4,
+            "accuracy": 0.453226,
+            "precision": 0.261602,
+            "recall": 0.833269,
+            "f1": 0.398192,
+            "coveo_weighted_micro_f1": 2.036692,
+            "checkpoint_accuracy": {
+              "0": 0.477707,
+              "2": 0.416444,
+              "4": 0.414828,
+              "6": 0.44717,
+              "8": 0.474776,
+              "10": 0.508878
+            },
+            "confusion_matrix": {
+              "tn": 35552,
+              "fp": 66653,
+              "fn": 4725,
+              "tp": 23614
+            }
+          },
+          {
+            "threshold": 0.5,
+            "accuracy": 0.623246,
+            "precision": 0.310949,
+            "recall": 0.604891,
+            "f1": 0.410749,
+            "coveo_weighted_micro_f1": 2.801048,
+            "checkpoint_accuracy": {
+              "0": 0.650781,
+              "2": 0.597018,
+              "4": 0.597529,
+              "6": 0.61561,
+              "8": 0.631184,
+              "10": 0.650581
+            },
+            "confusion_matrix": {
+              "tn": 64219,
+              "fp": 37986,
+              "fn": 11197,
+              "tp": 17142
+            }
+          },
+          {
+            "threshold": 0.6,
+            "accuracy": 0.730298,
+            "precision": 0.364061,
+            "recall": 0.32457,
+            "f1": 0.343183,
+            "coveo_weighted_micro_f1": 3.283198,
+            "checkpoint_accuracy": {
+              "0": 0.75062,
+              "2": 0.721776,
+              "4": 0.721785,
+              "6": 0.721324,
+              "8": 0.723114,
+              "10": 0.733514
+            },
+            "confusion_matrix": {
+              "tn": 86138,
+              "fp": 16067,
+              "fn": 19141,
+              "tp": 9198
+            }
+          },
+          {
+            "threshold": 0.7,
+            "accuracy": 0.773264,
+            "precision": 0.404459,
+            "recall": 0.094111,
+            "f1": 0.152692,
+            "coveo_weighted_micro_f1": 3.477581,
+            "checkpoint_accuracy": {
+              "0": 0.789191,
+              "2": 0.76573,
+              "4": 0.772677,
+              "6": 0.768621,
+              "8": 0.766791,
+              "10": 0.765963
+            },
+            "confusion_matrix": {
+              "tn": 98278,
+              "fp": 3927,
+              "fn": 25672,
+              "tp": 2667
+            }
+          }
+        ]
+      },
+      "top_features": [
+        {
+          "feature": "non_paired_event_count",
+          "importance": 1.285143,
+          "signed_coef": -1.285143
+        },
+        {
+          "feature": "pageview_count",
+          "importance": 0.972892,
+          "signed_coef": 0.972892
+        },
+        {
+          "feature": "event_count",
+          "importance": 0.667057,
+          "signed_coef": 0.667057
+        },
+        {
+          "feature": "unique_products_viewed",
+          "importance": 0.401322,
+          "signed_coef": -0.401322
+        },
+        {
+          "feature": "target_views_per_session_event",
+          "importance": 0.37212,
+          "signed_coef": -0.37212
+        },
+        {
+          "feature": "target_product_interest_ratio",
+          "importance": 0.310355,
+          "signed_coef": 0.310355
+        },
+        {
+          "feature": "target_product_category_l1_0665a81d19c89281cc00e7f7d779ded2ed42c933838602c303f2364d8e6b7059",
+          "importance": 0.280254,
+          "signed_coef": -0.280254
+        },
+        {
+          "feature": "target_product_category_l1_1764afa1f05ee0c655c2a48d9115ec00168d1a594f7f63ff6daca25ff569a3c4",
+          "importance": 0.277737,
+          "signed_coef": 0.277737
+        },
+        {
+          "feature": "remove_count",
+          "importance": 0.230383,
+          "signed_coef": 0.230383
+        },
+        {
+          "feature": "time_since_last_product_ms",
+          "importance": 0.145515,
+          "signed_coef": 0.145515
+        },
+        {
+          "feature": "target_product_category_l1_f549918f716c59de0018c6252a3d95db8ddf857c02399cc29d72613cf565d0dc",
+          "importance": 0.136284,
+          "signed_coef": -0.136284
+        },
+        {
+          "feature": "events_after_first_add",
+          "importance": 0.122377,
+          "signed_coef": -0.122377
+        }
+      ]
+    },
+    {
+      "model_name": "decision_tree",
+      "train_seconds": 32.08,
+      "val_inference_seconds": 0.406,
+      "artifact_path": "C:/My Projects/Data Science & Data Analytics Projects/Portfolio Project/Cart IQ ML E-Commerce Project/models/baselines/decision_tree.joblib",
+      "validation_metrics": {
+        "n_samples": 130544,
+        "positive_rate": 0.217084,
+        "roc_auc": 0.663589,
+        "pr_auc": 0.347203,
+        "log_loss": 0.49393,
+        "brier_score": 0.15964,
+        "capacity_precision": {
+          "top_5pct": 0.45871,
+          "top_10pct": 0.424391,
+          "top_20pct": 0.374086
+        },
+        "at_0_50": {
+          "threshold": 0.5,
+          "accuracy": 0.784617,
+          "precision": 0.547762,
+          "recall": 0.04492,
+          "f1": 0.083032,
+          "coveo_weighted_micro_f1": 3.529805,
+          "checkpoint_accuracy": {
+            "0": 0.795424,
+            "2": 0.772609,
+            "4": 0.78476,
+            "6": 0.782613,
+            "8": 0.784908,
+            "10": 0.784904
+          },
+          "confusion_matrix": {
+            "tn": 101154,
+            "fp": 1051,
+            "fn": 27066,
+            "tp": 1273
+          }
+        },
+        "best_by_coveo_weighted_micro_f1": {
+          "threshold": 0.6,
+          "accuracy": 0.784816,
+          "precision": 0.650852,
+          "recall": 0.018879,
+          "f1": 0.036693,
+          "coveo_weighted_micro_f1": 3.530685,
+          "checkpoint_accuracy": {
+            "0": 0.795827,
+            "2": 0.772944,
+            "4": 0.7854,
+            "6": 0.782773,
+            "8": 0.78503,
+            "10": 0.783859
+          },
+          "confusion_matrix": {
+            "tn": 101918,
+            "fp": 287,
+            "fn": 27804,
+            "tp": 535
+          }
+        },
+        "best_by_f1": {
+          "threshold": 0.3,
+          "accuracy": 0.716295,
+          "precision": 0.364029,
+          "recall": 0.410812,
+          "f1": 0.386008,
+          "coveo_weighted_micro_f1": 3.218521,
+          "checkpoint_accuracy": {
+            "0": 0.744977,
+            "2": 0.711736,
+            "4": 0.708421,
+            "6": 0.701426,
+            "8": 0.700604,
+            "10": 0.70977
+          },
+          "confusion_matrix": {
+            "tn": 81866,
+            "fp": 20339,
+            "fn": 16697,
+            "tp": 11642
+          }
+        },
+        "threshold_sweep": [
+          {
+            "threshold": 0.3,
+            "accuracy": 0.716295,
+            "precision": 0.364029,
+            "recall": 0.410812,
+            "f1": 0.386008,
+            "coveo_weighted_micro_f1": 3.218521,
+            "checkpoint_accuracy": {
+              "0": 0.744977,
+              "2": 0.711736,
+              "4": 0.708421,
+              "6": 0.701426,
+              "8": 0.700604,
+              "10": 0.70977
+            },
+            "confusion_matrix": {
+              "tn": 81866,
+              "fp": 20339,
+              "fn": 16697,
+              "tp": 11642
+            }
+          },
+          {
+            "threshold": 0.4,
+            "accuracy": 0.773456,
+            "precision": 0.439621,
+            "recall": 0.158651,
+            "f1": 0.233159,
+            "coveo_weighted_micro_f1": 3.477151,
+            "checkpoint_accuracy": {
+              "0": 0.795362,
+              "2": 0.768593,
+              "4": 0.768238,
+              "6": 0.765429,
+              "8": 0.762765,
+              "10": 0.764014
+            },
+            "confusion_matrix": {
+              "tn": 96474,
+              "fp": 5731,
+              "fn": 23843,
+              "tp": 4496
+            }
+          },
+          {
+            "threshold": 0.5,
+            "accuracy": 0.784617,
+            "precision": 0.547762,
+            "recall": 0.04492,
+            "f1": 0.083032,
+            "coveo_weighted_micro_f1": 3.529805,
+            "checkpoint_accuracy": {
+              "0": 0.795424,
+              "2": 0.772609,
+              "4": 0.78476,
+              "6": 0.782613,
+              "8": 0.784908,
+              "10": 0.784904
+            },
+            "confusion_matrix": {
+              "tn": 101154,
+              "fp": 1051,
+              "fn": 27066,
+              "tp": 1273
+            }
+          },
+          {
+            "threshold": 0.6,
+            "accuracy": 0.784816,
+            "precision": 0.650852,
+            "recall": 0.018879,
+            "f1": 0.036693,
+            "coveo_weighted_micro_f1": 3.530685,
+            "checkpoint_accuracy": {
+              "0": 0.795827,
+              "2": 0.772944,
+              "4": 0.7854,
+              "6": 0.782773,
+              "8": 0.78503,
+              "10": 0.783859
+            },
+            "confusion_matrix": {
+              "tn": 101918,
+              "fp": 287,
+              "fn": 27804,
+              "tp": 535
+            }
+          },
+          {
+            "threshold": 0.7,
+            "accuracy": 0.783828,
+            "precision": 0.697674,
+            "recall": 0.00741,
+            "f1": 0.014665,
+            "coveo_weighted_micro_f1": 3.525968,
+            "checkpoint_accuracy": {
+              "0": 0.795827,
+              "2": 0.772981,
+              "4": 0.785217,
+              "6": 0.779847,
+              "8": 0.782163,
+              "10": 0.782188
+            },
+            "confusion_matrix": {
+              "tn": 102114,
+              "fp": 91,
+              "fn": 28129,
+              "tp": 210
+            }
+          }
+        ]
+      },
+      "top_features": [
+        {
+          "feature": "time_since_last_product_ms",
+          "importance": 0.185304
+        },
+        {
+          "feature": "remove_count",
+          "importance": 0.160509
+        },
+        {
+          "feature": "target_product_price_bucket",
+          "importance": 0.108886
+        },
+        {
+          "feature": "unique_products_viewed",
+          "importance": 0.102105
+        },
+        {
+          "feature": "time_since_prev_target_interaction_ms",
+          "importance": 0.09338
+        },
+        {
+          "feature": "target_views_per_session_event",
+          "importance": 0.075423
+        },
+        {
+          "feature": "time_since_first_add_ms",
+          "importance": 0.051385
+        },
+        {
+          "feature": "target_product_views",
+          "importance": 0.03637
+        },
+        {
+          "feature": "target_product_category_l1_0665a81d19c89281cc00e7f7d779ded2ed42c933838602c303f2364d8e6b7059",
+          "importance": 0.026289
+        },
+        {
+          "feature": "non_paired_event_count",
+          "importance": 0.025586
+        },
+        {
+          "feature": "time_to_first_add_ms",
+          "importance": 0.023433
+        },
+        {
+          "feature": "target_product_interest_ratio",
+          "importance": 0.01963
+        }
+      ]
+    },
+    {
+      "model_name": "random_forest",
+      "train_seconds": 137.946,
+      "val_inference_seconds": 2.926,
+      "artifact_path": "C:/My Projects/Data Science & Data Analytics Projects/Portfolio Project/Cart IQ ML E-Commerce Project/models/baselines/random_forest.joblib",
+      "validation_metrics": {
+        "n_samples": 130544,
+        "positive_rate": 0.217084,
+        "roc_auc": 0.69131,
+        "pr_auc": 0.383217,
+        "log_loss": 0.484595,
+        "brier_score": 0.156468,
+        "capacity_precision": {
+          "top_5pct": 0.514632,
+          "top_10pct": 0.461468,
+          "top_20pct": 0.40645
+        },
+        "at_0_50": {
+          "threshold": 0.5,
+          "accuracy": 0.78464,
+          "precision": 0.626832,
+          "recall": 0.01962,
+          "f1": 0.038048,
+          "coveo_weighted_micro_f1": 3.529812,
+          "checkpoint_accuracy": {
+            "0": 0.795827,
+            "2": 0.77365,
+            "4": 0.785309,
+            "6": 0.783092,
+            "8": 0.783078,
+            "10": 0.782884
+          },
+          "confusion_matrix": {
+            "tn": 101874,
+            "fp": 331,
+            "fn": 27783,
+            "tp": 556
+          }
+        },
+        "best_by_coveo_weighted_micro_f1": {
+          "threshold": 0.5,
+          "accuracy": 0.78464,
+          "precision": 0.626832,
+          "recall": 0.01962,
+          "f1": 0.038048,
+          "coveo_weighted_micro_f1": 3.529812,
+          "checkpoint_accuracy": {
+            "0": 0.795827,
+            "2": 0.77365,
+            "4": 0.785309,
+            "6": 0.783092,
+            "8": 0.783078,
+            "10": 0.782884
+          },
+          "confusion_matrix": {
+            "tn": 101874,
+            "fp": 331,
+            "fn": 27783,
+            "tp": 556
+          }
+        },
+        "best_by_f1": {
+          "threshold": 0.3,
+          "accuracy": 0.742393,
+          "precision": 0.402585,
+          "recall": 0.385723,
+          "f1": 0.393974,
+          "coveo_weighted_micro_f1": 3.336985,
+          "checkpoint_accuracy": {
+            "0": 0.76665,
+            "2": 0.736985,
+            "4": 0.736018,
+            "6": 0.732869,
+            "8": 0.731593,
+            "10": 0.73254
+          },
+          "confusion_matrix": {
+            "tn": 85984,
+            "fp": 16221,
+            "fn": 17408,
+            "tp": 10931
+          }
+        },
+        "threshold_sweep": [
+          {
+            "threshold": 0.3,
+            "accuracy": 0.742393,
+            "precision": 0.402585,
+            "recall": 0.385723,
+            "f1": 0.393974,
+            "coveo_weighted_micro_f1": 3.336985,
+            "checkpoint_accuracy": {
+              "0": 0.76665,
+              "2": 0.736985,
+              "4": 0.736018,
+              "6": 0.732869,
+              "8": 0.731593,
+              "10": 0.73254
+            },
+            "confusion_matrix": {
+              "tn": 85984,
+              "fp": 16221,
+              "fn": 17408,
+              "tp": 10931
+            }
+          },
+          {
+            "threshold": 0.4,
+            "accuracy": 0.784318,
+            "precision": 0.513916,
+            "recall": 0.119235,
+            "f1": 0.193561,
+            "coveo_weighted_micro_f1": 3.528361,
+            "checkpoint_accuracy": {
+              "0": 0.794617,
+              "2": 0.774989,
+              "4": 0.784165,
+              "6": 0.783092,
+              "8": 0.781553,
+              "10": 0.78365
+            },
+            "confusion_matrix": {
+              "tn": 99009,
+              "fp": 3196,
+              "fn": 24960,
+              "tp": 3379
+            }
+          },
+          {
+            "threshold": 0.5,
+            "accuracy": 0.78464,
+            "precision": 0.626832,
+            "recall": 0.01962,
+            "f1": 0.038048,
+            "coveo_weighted_micro_f1": 3.529812,
+            "checkpoint_accuracy": {
+              "0": 0.795827,
+              "2": 0.77365,
+              "4": 0.785309,
+              "6": 0.783092,
+              "8": 0.783078,
+              "10": 0.782884
+            },
+            "confusion_matrix": {
+              "tn": 101874,
+              "fp": 331,
+              "fn": 27783,
+              "tp": 556
+            }
+          },
+          {
+            "threshold": 0.6,
+            "accuracy": 0.783629,
+            "precision": 0.724638,
+            "recall": 0.005293,
+            "f1": 0.010509,
+            "coveo_weighted_micro_f1": 3.525075,
+            "checkpoint_accuracy": {
+              "0": 0.795827,
+              "2": 0.772981,
+              "4": 0.785217,
+              "6": 0.780698,
+              "8": 0.781248,
+              "10": 0.780308
+            },
+            "confusion_matrix": {
+              "tn": 102148,
+              "fp": 57,
+              "fn": 28189,
+              "tp": 150
+            }
+          },
+          {
+            "threshold": 0.7,
+            "accuracy": 0.782931,
+            "precision": 0.583333,
+            "recall": 0.000247,
+            "f1": 0.000494,
+            "coveo_weighted_micro_f1": 3.521791,
+            "checkpoint_accuracy": {
+              "0": 0.795827,
+              "2": 0.772981,
+              "4": 0.785217,
+              "6": 0.779847,
+              "8": 0.778625,
+              "10": 0.77808
+            },
+            "confusion_matrix": {
+              "tn": 102200,
+              "fp": 5,
+              "fn": 28332,
+              "tp": 7
+            }
+          }
+        ]
+      },
+      "top_features": [
+        {
+          "feature": "time_since_last_product_ms",
+          "importance": 0.101624
+        },
+        {
+          "feature": "time_since_prev_target_interaction_ms",
+          "importance": 0.080269
+        },
+        {
+          "feature": "target_product_price_bucket",
+          "importance": 0.072886
+        },
+        {
+          "feature": "remove_count",
+          "importance": 0.059606
+        },
+        {
+          "feature": "unique_products_viewed",
+          "importance": 0.058422
+        },
+        {
+          "feature": "time_since_first_add_ms",
+          "importance": 0.051585
+        },
+        {
+          "feature": "target_product_interest_ratio",
+          "importance": 0.048844
+        },
+        {
+          "feature": "time_to_first_add_ms",
+          "importance": 0.048139
+        },
+        {
+          "feature": "elapsed_session_time_ms",
+          "importance": 0.044836
+        },
+        {
+          "feature": "target_views_per_session_event",
+          "importance": 0.043192
+        },
+        {
+          "feature": "product_detail_count",
+          "importance": 0.041263
+        },
+        {
+          "feature": "pageview_count",
+          "importance": 0.036954
+        }
+      ]
+    }
+  ]
+}

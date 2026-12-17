@@ -1,0 +1,230 @@
+{
+  "generated_at_utc": "2026-12-05T20:29:58.512283+00:00",
+  "silver_dir": "data/silver/full",
+  "pipeline_summary": {
+    "status": "completed",
+    "generated_at_utc": "2026-12-05T20:29:30.290102+00:00",
+    "raw_dir": "c:/My Projects/Data Science & Data Analytics Projects/Portfolio Project/Cart IQ ML E-Commerce Project/data/raw/full",
+    "silver_dir": "c:/My Projects/Data Science & Data Analytics Projects/Portfolio Project/Cart IQ ML E-Commerce Project/data/silver/full",
+    "browsing": {
+      "raw_rows": 36079307,
+      "valid_rows_before_dedup": 36079307,
+      "exact_duplicates_removed": 1800,
+      "quarantined_rows": 0,
+      "retained_rows": 36077507,
+      "distinct_sessions": 4934699,
+      "timestamp_tie_rows": 19548996,
+      "paired_pdp_pageview_rows": 9763112,
+      "reordered_rows": 338
+    },
+    "search": {
+      "raw_rows": 819516,
+      "quarantined_rows": 0,
+      "exact_duplicates_removed": 2,
+      "retained_rows": 819514,
+      "distinct_sessions": 550100,
+      "rows_with_returned_products": 602753,
+      "rows_with_clicked_products": 179495
+    },
+    "catalog": {
+      "raw_rows": 66386,
+      "quarantined_rows": 0,
+      "duplicate_skus_removed": 0,
+      "retained_products": 66386,
+      "products_with_any_metadata": 32052,
+      "products_with_description_vector": 31950,
+      "products_with_image_vector": 28370
+    },
+    "unified_timeline_rows": 36897021,
+    "total_quarantined_rows": 0,
+    "referential_integrity": {
+      "browsing_distinct_skus": 57483,
+      "catalog_distinct_skus": 66386,
+      "browsing_skus_in_catalog": 57483,
+      "browsing_and_search_session_overlap": 474117
+    }
+  },
+  "completeness": {
+    "fact_session_event": {
+      "event_id": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "session_id_hash": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "event_timestamp": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "event_type": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "product_action": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "product_sku_hash": {
+        "null_count": 25646976,
+        "null_pct": 71.09
+      },
+      "hashed_url": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "event_sequence": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "source_record_number": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "is_timestamp_tie": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "is_paired_pdp_pageview": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "was_reordered_from_raw": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "data_quality_flag": {
+        "null_count": 0,
+        "null_pct": 0.0
+      }
+    },
+    "fact_search_event": {
+      "search_event_id": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "session_id_hash": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "event_timestamp": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "query_vector": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "returned_products": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "clicked_products": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "returned_count": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "clicked_count": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "search_sequence": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "source_record_number": {
+        "null_count": 0,
+        "null_pct": 0.0
+      }
+    },
+    "dim_product": {
+      "product_sku_hash": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "category_hash": {
+        "null_count": 34334,
+        "null_pct": 51.72
+      },
+      "category_level_1": {
+        "null_count": 34334,
+        "null_pct": 51.72
+      },
+      "category_level_2": {
+        "null_count": 34350,
+        "null_pct": 51.74
+      },
+      "category_level_3": {
+        "null_count": 35058,
+        "null_pct": 52.81
+      },
+      "price_bucket": {
+        "null_count": 34348,
+        "null_pct": 51.74
+      },
+      "description_vector": {
+        "null_count": 34436,
+        "null_pct": 51.87
+      },
+      "image_vector": {
+        "null_count": 38016,
+        "null_pct": 57.27
+      },
+      "has_description_vector": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "has_image_vector": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "has_any_metadata": {
+        "null_count": 0,
+        "null_pct": 0.0
+      }
+    }
+  },
+  "consistency": {
+    "event_type_x_product_action": [
+      {
+        "event_type": "pageview",
+        "product_action": "",
+        "count": 25646976
+      },
+      {
+        "event_type": "event_product",
+        "product_action": "detail",
+        "count": 9707556
+      },
+      {
+        "event_type": "event_product",
+        "product_action": "add",
+        "count": 329542
+      },
+      {
+        "event_type": "event_product",
+        "product_action": "remove",
+        "count": 316232
+      },
+      {
+        "event_type": "event_product",
+        "product_action": "purchase",
+        "count": 77201
+      }
+    ],
+    "paired_pdp_pageview_count": 9763112
+  },
+  "sequence_quality": {
+    "timeline_total_rows": 36897021,
+    "browsing_timestamp_ties": 19548996,
+    "browsing_reordered_from_raw": 338
+  },
+  "quarantine": {
+    "total_quarantined": 0,
+    "breakdown": []
+  }
+}

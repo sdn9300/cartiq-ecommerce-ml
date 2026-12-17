@@ -1,0 +1,63 @@
+# Centralized CartIQ Platform Configuration
+
+project:
+  name: "CartIQ"
+  dataset: "Coveo SIGIR eCommerce Data Challenge 2021"
+  seed: 42
+  non_commercial_research_only: true
+
+paths:
+  raw_sample_dir: "data/raw/sample"
+  raw_full_dir: "data/raw/full/SIGIR-ecom-data-challenge/train"
+  silver_dir: "data/silver/full"
+  gold_dir: "data/gold/full"
+  models_dir: "models"
+  reports_dir: "reports"
+  mlruns_dir: "mlruns"
+  logs_dir: "logs"
+
+splits:
+  strategy: "deterministic_session_hash"
+  train_ratio: 0.70
+  val_ratio: 0.15
+  test_ratio: 0.15
+
+purchase_intent:
+  checkpoints: [0, 2, 4, 6, 8, 10]
+  raw_feature_count: 37
+  primary_target: "sku_purchase_target"
+  sensitivity_target: "session_purchase_target"
+  selected_model_name: "lgbm_high_cap_127_sigmoid"
+  model_version: "purchase_intent_v1.0.0"
+  thresholds:
+    operational_f1: 0.25
+    coveo_benchmark: 0.50
+
+recommender:
+  model_version: "recommender_hybrid_v1.0.0"
+  top_k_max: 20
+  blend_weights:
+    alpha_behaviour: 0.92
+    beta_content: 0.05
+    gamma_search: 0.03
+    image_content_weight: 0.35
+
+monitoring:
+  psi_thresholds:
+    moderate_shift: 0.10
+    significant_drift: 0.25
+  max_inference_log_events: 2000
+
+serving:
+  api_host: "127.0.0.1"
+  api_port: 8000
+  streamlit_port: 8501
+  max_batch_rows: 5000
+  max_batch_csv_bytes: 5242880
+
+agent:
+  default_provider: "auto"
+  default_groq_model: "llama-3.3-70b-versatile"
+  default_openai_model: "gpt-4o-mini"
+  max_tool_iterations: 4
+  sql_max_rows: 50
